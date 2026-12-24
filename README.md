@@ -1,25 +1,36 @@
-# Hi, I'm Lucas Nguyen 👋
+# Hi, I'm Lucas Nguyen
 
-I am a Geomatics Engineering student minor in Software Engineering at the University of Calgary, with an expected graduation in April 2028. I combine a rigorous foundation in geospatial data analysis with strong software development skills. Currently, I am seeking a 12-16 month internship where I can apply my expertise in Python, C++, and systems integration to solve complex, real-world engineering challenges.
+Geomatics Engineering undergraduate (Minor in Software Engineering) at the **Schulich School of Engineering, University of Calgary**. I build software and spatial data pipelines across **GNSS/positioning, autonomous systems, GIS, and backend/data engineering**.
 
-### 🚀 What I'm Doing
-*   **Autonomous Systems & Mapping:** Building end-to-end architectures that integrate offline geospatial mapping pipelines with real-time ROS 2 control stacks. 
-*   **Spatial Data Engineering:** Processing raw LiDAR point clouds and applying mathematical algorithms like RANSAC to extract and structure environmental data.
-*   **Systems Integration:** Developing coordinate auto-zeroing state estimators to bridge local odometry with global map origins, resolving critical frame-of-reference mismatches.
+**Open to 4–16 month engineering internships in Calgary** (available **Winter 2027, May 2027, or Fall 2027**).
 
-### 🛠️ Tech Stack
-*   **Languages:** Python, C++, Java, JavaScript, SQL
-*   **Frameworks & Simulators:** ROS 2, Open3D, CARLA, Gradle
-*   **Geospatial & Tools:** Lanelet2, Git, MySQL, Least Squares Adjustment, Coordinate Transformations
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasnguyen1370-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/lucasnguyen1370)
+[![Email](https://img.shields.io/badge/Email-lucas.nguyen1370%40gmail.com-D14836?style=flat&logo=gmail)](mailto:lucas.nguyen1370@gmail.com)
 
-### 🌟 Featured Projects
-*   **Autonomous Navigation & HD Vector Mapping Pipeline:** Processed `.mcap` point clouds to extract drivable boundaries and procedurally generated Lanelet2 XML (`.osm`) vector maps. Designed the architecture to bridge static environmental data with dynamic simulation environments.
-*   **C++ NMEA 0183 Data Parser:** Developed a custom parsing tool to extract and structure complex GPS data from raw text streams, utilizing data validation algorithms to improve coordinate accuracy by 15%.
-*   **Minimax AI Tic-tac-toe:** Engineered a responsive GUI application featuring an AI opponent powered by the Minimax algorithm and recursive game theory logic for zero-latency decision-making.
+---
 
-### 🏆 Achievements
-*   **Hackathon:** Awarded Third Prize at GHacks (Winter 2024).
+### Focus Areas & Current Work
+- **Autonomy & Mapping:** LiDAR point cloud processing, HD vector mapping (Lanelet2), and ROS 2 closed-loop navigation in CARLA
+- **GNSS & Positioning:** C++ telemetry parsing, geodetic coordinate transformations (WGS84), and tightly coupled RTK/INS EKF sensor fusion
+- **Software & Data:** Relational database design (MySQL/PostgreSQL), structured data validation, and modular OOP architectures
 
-### 📫 Let's Connect
-*   **LinkedIn:** linkedin.com/in/lucasnguyen1370/
-*   **Email:** lucas.nguyen1370@gmail.com
+---
+
+### Featured Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[Autonomous Navigation & HD Vector Mapping Pipeline](https://github.com/waxier137/<mapping-repo>)** | `Python` `ROS 2` `CARLA` `Open3D` `Lanelet2` | End-to-end pipeline converting `.mcap` LiDAR point clouds into georeferenced Lanelet2 (`.osm`) HD vector maps via RANSAC planar segmentation for closed-loop ROS 2 navigation. |
+| **[NMEA 0183 Data Parser](https://github.com/waxier137/<nmea-repo>)** | `C++` `CMake` `OOP` | Modular C++ library parsing `$GPGGA`, `$GPRMC`, and `$GPGSA` telemetry streams with bitwise XOR checksum verification, schema validation, and WGS84 decimal degree conversion. |
+| **[Flight Booking System](https://github.com/waxier137/<flight-repo>)** | `Java` `MySQL` `JDBC` `Gradle` | Team-built reservation system backed by a normalized MySQL schema managing flight schedules, seat availability, authentication, and booking transactions. |
+
+---
+
+### Tech Stack
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, Java, JavaScript, SQL, MATLAB |
+| **Robotics & 3D** | ROS 2, Open3D, Lanelet2, CARLA, CMake |
+| **Geomatics & GIS** | ArcGIS, Coordinate Transformations, Georeferencing, Spatial Analysis, Least Squares Adjustment |
+| **Data & Dev Tools** | MySQL, PostgreSQL, JDBC, Git, Gradle |
