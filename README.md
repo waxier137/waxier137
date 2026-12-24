@@ -2,7 +2,7 @@
 
 Geomatics Engineering undergraduate (Minor in Software Engineering) at the **Schulich School of Engineering, University of Calgary**. I build software and spatial data pipelines across **GNSS/positioning, autonomous systems, GIS, and backend/data engineering**.
 
-**Open to 4–16 month engineering internships in Calgary** (available **Winter 2027, May 2027, or Fall 2027**).
+**Open to 12–16 month engineering internships in Calgary** (available **May 2027, Fall 2027, or Winter 2028**).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasnguyen1370-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/lucasnguyen1370)
 [![Email](https://img.shields.io/badge/Email-lucas.nguyen1370%40gmail.com-D14836?style=flat&logo=gmail)](mailto:lucas.nguyen1370@gmail.com)
