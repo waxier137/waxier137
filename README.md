@@ -20,9 +20,9 @@ Geomatics Engineering undergraduate (Minor in Software Engineering) at the **Sch
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[Autonomous Navigation & HD Vector Mapping Pipeline](https://github.com/waxier137/<mapping-repo>)** | `Python` `ROS 2` `CARLA` `Open3D` `Lanelet2` | End-to-end pipeline converting `.mcap` LiDAR point clouds into georeferenced Lanelet2 (`.osm`) HD vector maps via RANSAC planar segmentation for closed-loop ROS 2 navigation. |
-| **[NMEA 0183 Data Parser](https://github.com/waxier137/<nmea-repo>)** | `C++` `CMake` `OOP` | Modular C++ library parsing `$GPGGA`, `$GPRMC`, and `$GPGSA` telemetry streams with bitwise XOR checksum verification, schema validation, and WGS84 decimal degree conversion. |
-| **[Flight Booking System](https://github.com/waxier137/<flight-repo>)** | `Java` `MySQL` `JDBC` `Gradle` | Team-built reservation system backed by a normalized MySQL schema managing flight schedules, seat availability, authentication, and booking transactions. |
+| **[Autonomous Navigation & HD Vector Mapping Pipeline](https://github.com/waxier137/Carla_HD_Map_Generation)** | `Python` `ROS 2` `CARLA` `Open3D` `Lanelet2` | End-to-end pipeline converting `.mcap` LiDAR point clouds into georeferenced Lanelet2 (`.osm`) HD vector maps via RANSAC planar segmentation for closed-loop ROS 2 navigation. |
+| **[NMEA 0183 Data Parser](https://github.com/waxier137/NMEA_Parser_v2)** | `C++` `CMake` `OOP` | Modular C++ library parsing `$GPGGA`, `$GPRMC`, and `$GPGSA` telemetry streams with bitwise XOR checksum verification, schema validation, and WGS84 decimal degree conversion. |
+| **[Flight Booking System](https://github.com/malikmahdivika/FlightBookingApplication-480)** | `Java` `MySQL` `JDBC` `Gradle` | Team-built reservation system backed by a normalized MySQL schema managing flight schedules, seat availability, authentication, and booking transactions. |
 
 ---
 
